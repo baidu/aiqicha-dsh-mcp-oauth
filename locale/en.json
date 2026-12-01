@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "detail": "README.md",
+    "title": "Aiqicha Business Information",
+    "description": "Connect the Aiqicha enterprise business MCP service through OAuth. Sign in once in the browser, then query company registration, shareholders, investments, risks and IP data."
+  }
+}

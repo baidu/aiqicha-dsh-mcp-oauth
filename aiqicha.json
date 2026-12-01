@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "aiqicha",
+  "name": "爱企查·企业工商",
+  "vendor": "爱企查",
+  "icon": "./assets/aqc.svg",
+  "category": "工具与能力",
+  "summary": "企业工商信息 / 企业关系图谱 / 知识产权 / 经营风险 / 司法涉诉 / 经营状况"
+}
